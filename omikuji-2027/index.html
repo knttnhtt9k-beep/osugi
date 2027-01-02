@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#151a40"><meta name="design-revision" content="osugi-omikuji-production-R6"><title>2027年 奇跡の願望成就おみくじ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&amp;display=swap"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#151a40"><meta name="design-revision" content="osugi-omikuji-production-R7"><title>2027年 奇跡の願望成就おみくじ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&amp;display=swap"><style>
 :root{--paper:#fbf8f1;--ink:#212529;--red:#ff0000;--marker:#ffd700;--base:16px;--body:14.4px;--leading:25.6px;--para:22.4px;--gutter:15px;--serif:"Times New Roman","Hiragino Mincho ProN","Yu Mincho",serif;--sans:sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}
@@ -209,9 +209,17 @@ mark{background:linear-gradient(transparent 13%,#f6d86b 13%,#f6d86b 88%,transpar
 .chapter .feature-card>.service-thumbnail{width:calc(100% + 24px);max-width:none;margin:-14px -12px 22px}.chapter .feature-card>.service-thumbnail img{border-radius:0;box-shadow:none}.chapter .feature-card>h3.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.chapter .review .review-portrait{margin:0 0 18px}.review-portrait figcaption{text-align:right;font-size:12px;line-height:1.5;color:#51465a;margin-top:5px}
 /* Number emphasis and viewport-triggered centered text motion */
 .chapter p.number-frame{display:block;width:100%;box-sizing:border-box;margin:28px auto 24px;padding:22px 8px;background:linear-gradient(135deg,#fffefa,#f9edd5 55%,#fffefa);border:2px solid #ba9655;outline:1px solid #e4c990;outline-offset:-6px;color:var(--indigo);font-size:clamp(24px,7vw,34px);font-weight:900;line-height:1.5;letter-spacing:.035em;white-space:nowrap;box-shadow:0 4px 12px #19234412}
-@keyframes centered-text-enter{from{opacity:.32;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:no-preference){.centered-text-enter{animation:centered-text-enter .65s cubic-bezier(.2,.75,.3,1) both}}
-@media(prefers-reduced-motion:reduce){.centered-text-enter{animation:none;opacity:1;transform:none}}
+/* Centered body copy: slow, one-time entrance once it is well inside the viewport. */
+@keyframes centered-text-enter{0%{opacity:.12;transform:translateY(22px)}100%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+ .centered-text-pending{opacity:.12}
+ .centered-text-enter{animation:centered-text-enter 1.8s cubic-bezier(.25,.15,.25,1) .12s both}
+}
+@media(prefers-reduced-motion:reduce){
+ .centered-text-pending,.centered-text-enter{animation:none;opacity:1;transform:none}
+}
+
+.cta .cta-label{font:inherit;display:block;text-align:center;line-height:inherit}
 </style></head><body><main><article><section class="chapter intro"><h1 class="preview-hero visually-hidden duplicate-heading" data-src="1"><span>2027年</span>奇跡の願望成就<br>おみくじ</h1>
 <div class="fv-stack"><figure class="funnel-image fv-primary" data-content-image="01"><img src="assets/01.webp" alt="2027年 新春限定 奇跡の願望成就おみくじ。全4点1回500円、先着100枠、1月5日23:59まで。" width="1200" height="960" fetchpriority="high" loading="eager" decoding="async"></figure><figure class="funnel-image fv-support" data-content-image="00"><img src="assets/00.webp" alt="「大吉」のその先まで 僕が一人ずつお答えします。おみくじを一枚引いて今年叶えたい願いをひとつ。おすぎ本人が個別に霊視しLINEでお届け。" width="1200" height="960" loading="lazy" decoding="async"></figure><figure class="funnel-image fv-support" data-content-image="02"><img src="assets/02.webp" alt="1回500円で届く4つの贈り物、開運日つきおみくじ、個別霊視の御神託、待ち受け護符、新春祈願ボイス。" width="1200" height="960" loading="lazy" decoding="async"></figure></div>
 <p data-src="4" class="purchase-emphasis visually-hidden duplicate-heading">「大吉」のその先まで<br>
@@ -221,7 +229,7 @@ mark{background:linear-gradient(transparent 13%,#f6d86b 13%,#f6d86b 88%,transpar
 お札の意味と最初の一歩を<br>
 LINEでお届けします</p><div class="check-list" data-src="7"><p>① 恋愛運・金運・仕事運と<br>開運日がわかるおみくじ</p><p>② 願いひとつに、個別の御神託一通</p><p>③ お札に合わせた待ち受け護符</p><p>④ 新春祈願ボイス（皆さま共通）</p></div>
 
-<div data-src="10"><p class="price-line">４点すべてで<span class="red">1回500円</span></p><p class="deadline"><span class="red">先着100枠｜1月5日 23:59まで</span><br>100枠に達し次第受付終了です</p><p>御神託はお申し込みから<br>3〜5日を目安にお届けします。</p></div><div data-src="11" class="cta-wrap" id="first-cta"><button type="button" class="cta" disabled>個別霊視つきのおみくじに<br>申し込む（500円）<span aria-hidden="true">›</span></button><small>※申込先は準備中です</small></div><p data-src="12" class="bold">「待ち人、来る。」</p><p data-src="13">そう書いてあっても、知りたいのは<br>
+<div data-src="10"><p class="price-line">４点すべてで<span class="red">1回500円</span></p><p class="deadline"><span class="red">先着100枠｜1月5日 23:59まで</span><br>100枠に達し次第受付終了です</p><p>御神託はお申し込みから<br>3〜5日を目安にお届けします。</p></div><div data-src="11" class="cta-wrap" id="first-cta"><a class="cta" href="https://utage-system.com/p/nGeNrL4Cjz73"><strong class="cta-label">個別霊視つきのおみくじに<br>申し込む（500円）</strong><span aria-hidden="true">›</span></a></div><p data-src="12" class="bold">「待ち人、来る。」</p><p data-src="13">そう書いてあっても、知りたいのは<br>
 <span class="red">「私から連絡してもいいの？」</span><br>
 ということだったりします。</p><p data-src="14" class="bold">「あけましておめでとう」</p><p data-src="15">その一行を書いては消して、<br>
 <span class="red">もう三回。</span></p><p data-src="16">年が明けたら連絡しようと決めて、<br>
@@ -360,7 +368,7 @@ LINEでお届けします</p><div class="check-list" data-src="7"><p>① 恋愛�
 個別に霊視するのは<br>
 <span class="red">願いひとつ</span></p><p data-src="105">お札の意味と最初の一歩を綴った御神託は、<br>
 お申し込みから<span class="red">3〜5日を目安に</span><br>
-LINEでお届けします。</p><p data-src="106" class="deadline"><span class="red">先着100枠</span>｜1月5日 23:59まで</p><div data-src="107" class="cta-wrap"><button type="button" class="cta" disabled>個別霊視つきのおみくじに<br>申し込む（500円）<span aria-hidden="true">›</span></button><small>※申込先は準備中です</small></div></section><section class="chapter "><h2 data-src="108" class="section-heading">恋のことも暮らしのことも</h2>
+LINEでお届けします。</p><p data-src="106" class="deadline"><span class="red">先着100枠</span>｜1月5日 23:59まで</p><div data-src="107" class="cta-wrap"><a class="cta" href="https://utage-system.com/p/nGeNrL4Cjz73"><strong class="cta-label">個別霊視つきのおみくじに<br>申し込む（500円）</strong><span aria-hidden="true">›</span></a></div></section><section class="chapter "><h2 data-src="108" class="section-heading">恋のことも暮らしのことも</h2>
 
 <blockquote class="review"><h3 data-src="112">「<span class="red">知っていたから気づけた</span>」</h3><p data-src="113" class="attribution">※38歳の方・縁切り縁結び</p><figure class="funnel-image review-portrait" data-content-image="33"><img src="assets/33.jpg" alt="口コミのテーマに合わせた女性のイメージ画像（AI生成）" width="1200" height="960" loading="lazy" decoding="async"></figure><p data-src="114">「こういうサインが出たら<br>
 良縁が近づいている」と<br>
@@ -411,12 +419,12 @@ LINEでお届けします。</p><p data-src="106" class="deadline"><span class="
 <span class="red">100枠に達し次第、受付を終了します。</span></p><p data-src="158">御神託はお申し込みから<br>
 <span class="red">3〜5日を目安に</span>LINEでお届けします。</p>
 <figure class="funnel-image " data-content-image="16"><img src="assets/16.webp" alt="今年いちばん叶えたい願いをひとつ、僕に聞かせてください。先着100枠、1月5日23:59まで、全4点1回500円。" width="1200" height="960" loading="lazy" decoding="async"></figure>
-<div data-src="161" class="cta-wrap"><button type="button" class="cta" disabled>個別霊視つきのおみくじに<br>申し込む（500円）<span aria-hidden="true">›</span></button><small>※申込先は準備中です</small></div></section><section class="chapter closing"><h2 data-src="162" class="section-heading">追伸</h2><p data-src="163" class="bold">「あけましておめでとう」</p><p data-src="164">その先に書こうとして、<br>
+<div data-src="161" class="cta-wrap"><a class="cta" href="https://utage-system.com/p/nGeNrL4Cjz73"><strong class="cta-label">個別霊視つきのおみくじに<br>申し込む（500円）</strong><span aria-hidden="true">›</span></a></div></section><section class="chapter closing"><h2 data-src="162" class="section-heading">追伸</h2><p data-src="163" class="bold">「あけましておめでとう」</p><p data-src="164">その先に書こうとして、<br>
 結局、消してしまった言葉。</p><p data-src="165" class="purchase-emphasis"><span class="red">「本当はまた会いたい」</span></p><p data-src="166" class="purchase-emphasis">もしそのひと言が<br>
 今年いちばん叶えたい願いなら<br>
 <br>
 どうかきれいに書き直さずに<br>
-<mark>そのまま僕に聞かせてください</mark></p><p data-src="167" class="signature">おすぎ</p></section></article></main><div id="sticky-cta" class="sticky-cta" aria-hidden="true" inert><button type="button" class="cta" disabled>個別霊視つきのおみくじに<br>申し込む（500円）<span aria-hidden="true">›</span></button><small>※申込先は準備中です</small></div><script>
+<mark>そのまま僕に聞かせてください</mark></p><p data-src="167" class="signature">おすぎ</p></section></article></main><div id="sticky-cta" class="sticky-cta" aria-hidden="true" inert><a class="cta" href="https://utage-system.com/p/nGeNrL4Cjz73"><strong class="cta-label">個別霊視つきのおみくじに<br>申し込む（500円）</strong><span aria-hidden="true">›</span></a></div><script>
 (function(){
  const first=document.querySelector('#first-cta .cta'), sticky=document.getElementById('sticky-cta');
  if(!first||!sticky)return;
@@ -438,15 +446,16 @@ LINEでお届けします。</p><p data-src="106" class="deadline"><span class="
 
 (function(){
  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const selector='article .purchase-emphasis,article p.em,article p.emphasis,article p.offer-question,article h2.section-heading,article h3.section-heading,article h3.feature-heading,article p.sub,article .hero-message,article .price-line,article .deadline,article .wish-title,article .review h3';
- const nodes=[...document.querySelectorAll(selector)].filter(el=>!el.classList.contains('visually-hidden')&&el.getClientRects().length&&getComputedStyle(el).textAlign==='center');
+ const selector='article p.purchase-emphasis,article p.em,article p.emphasis,article p.offer-question,article p.hero-message';
+ const nodes=[...document.querySelectorAll(selector)].filter(el=>!el.matches('.visually-hidden,.duplicate-heading,.transition-band,.price-line,.deadline,.note')&&el.getClientRects().length&&getComputedStyle(el).textAlign==='center');
  const observer=new IntersectionObserver(entries=>{
    entries.forEach(entry=>{
-     if(!entry.isIntersecting)return;
+     if(!entry.isIntersecting||entry.intersectionRatio<.55)return;
+     entry.target.classList.remove('centered-text-pending');
      entry.target.classList.add('centered-text-enter');
      observer.unobserve(entry.target);
    });
- },{threshold:.12,rootMargin:'0px 0px -4% 0px'});
- nodes.forEach(el=>observer.observe(el));
+ },{threshold:.55,rootMargin:'0px 0px -16% 0px'});
+ nodes.forEach(el=>{el.classList.add('centered-text-pending');observer.observe(el)});
 })();
 </script></body></html>
